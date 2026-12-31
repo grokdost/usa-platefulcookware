@@ -14,3 +14,7 @@
 - https://titaniumpanreviews.com/
 - https://stopista.com/plateful-titanium-pro-pan/
 - https://www.plateful.co/pages/reviews
+
+## Dec 31 update (2026-12-31)
+- Title kept in USA Website format
+- Official/public review source: https://www.plateful.co/pages/reviews
